@@ -1,0 +1,367 @@
+1780210839731	geckodriver	INFO	Listening on 127.0.0.1:4676
+1780210839741	webdriver::server	DEBUG	-> POST /session {
+  "capabilities": {
+    "firstMatch": [
+      {
+        "acceptInsecureCerts": true,
+        "browserName" ... irefox\\firefox.exe",
+          "prefs": {
+            "remote.active-protocols": 1
+          }
+        }
+      }
+    ]
+  }
+}
+1780210839741	geckodriver::capabilities	DEBUG	Trying to read firefox version from ini files
+1780210839742	geckodriver::capabilities	DEBUG	Found version 151.0.1
+1780210839748	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-no-remote" "-profile" "C:\\Users\\it\\AppData\\Local\\Temp\\rust_mozprofileABEjaW"
+1780210839753	geckodriver::marionette	DEBUG	Waiting 60s to connect to browser on 127.0.0.1
+1780210840357	Marionette	INFO	Marionette enabled
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref apz.content_response_timeout to 60000
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.backup.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.contentblocking.introCount to 99
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.discovery.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.download.panel.shown to true
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.http.blank_page_with_error_response.enabled to true
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.ml.enable to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.newtabpage.activity-stream.testing.shouldInitializeFeeds to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.newtabpage.activity-stream.showSponsoredTopSites to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.pagethumbnails.capturing_disabled to true
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.region.network.url to 
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.safebrowsing.blockedURIs.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.safebrowsing.downloads.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.safebrowsing.malware.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.safebrowsing.phishing.enabled to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.search.update to false
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.startup.couldRestoreSession.count to -1
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.tabs.remote.unloadDelayMs to 0
+1780210840358	RemoteAgent	DEBUG	Setting recommended pref browser.tabs.unloadOnLowMemory to false
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.tabs.warnOnClose to false
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.tabs.warnOnCloseOtherTabs to false
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.tabs.warnOnOpen to false
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.toolbars.bookmarks.visibility to never
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.topsites.contile.enabled to false
+1780210840359	RemoteAgent	DEBUG	Setting recommended pref browser.translations.enable to false
+1780210840363	RemoteAgent	DEBUG	Setting recommended pref browser.usedOnWindows10.introURL to 
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref browser.urlbar.merino.endpointURL to 
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref browser.urlbar.merino.ohttpConfigURL to 
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref browser.urlbar.merino.ohttpRelayURL to 
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref browser.urlbar.suggest.searches to false
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref datareporting.policy.dataSubmissionPolicyAccepted to false
+1780210840364	RemoteAgent	DEBUG	Setting recommended pref datareporting.usage.uploadEnabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref telemetry.fog.test.localhost_port to -1
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.disable_open_during_load to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.file.createInChild to true
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.input_events.security.minNumTicks to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.input_events.security.minTimeElapsedInMS to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref threads.lower_mainthread_priority_in_background.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.ipc.processPriorityManager.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.max_chrome_script_run_time to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.max_script_run_time to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.navigation.navigationRateLimit.count to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.permissions.testing.enabled to true
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.push.connection.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.screenorientation.allow-lock to true
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref dom.successive_dialog_time_limit to 0
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.formautofill.addresses.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.formautofill.creditCards.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.getAddons.cache.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.getAddons.discovery.api_url to data:, 
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.blocklist.detailsURL to http://%(server)s/extensions-dummy/blocklistDetailsURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.blocklist.itemURL to http://%(server)s/extensions-dummy/blocklistItemURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.hotfix.url to http://%(server)s/extensions-dummy/hotfixURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.systemAddon.update.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.update.background.url to http://%(server)s/extensions-dummy/updateBackgroundURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.update.url to http://%(server)s/extensions-dummy/updateURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.getAddons.get.url to http://%(server)s/extensions-dummy/repositoryGetURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref extensions.getAddons.search.browseURL to http://%(server)s/extensions-dummy/repositoryBrowseURL
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref geo.prompt.open_system_prefs to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref geo.provider.network.url to 
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref identity.fxaccounts.auth.uri to https://{server}/dummy/fxa
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref mousewheel.allow_scrolling_more_than_one_page to true
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref network.connectivity-service.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref network.http.prompt-temp-redirect to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref places.semanticHistory.featureGate to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref privacy.trackingprotection.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref privacy.trackingprotection.pbmode.enabled to false
+1780210840365	RemoteAgent	DEBUG	Setting recommended pref remote.prefs.recommended.applied to true
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref security.fileuri.strict_origin_policy to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref security.notification_enable_delay to 0
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref security.remote_settings.intermediates.enabled to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref services.settings.loglevel to off
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref signon.autofillForms to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref signon.management.page.breach-alerts.enabled to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref signon.management.page.vulnerable-passwords.enabled to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref signon.rememberSignons to false
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref termsofuse.bypassNotification to true
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref toolkit.telemetry.server to https://%(server)s/telemetry-dummy/
+1780210840366	RemoteAgent	DEBUG	Setting recommended pref widget.windows.window_occlusion_tracking.enabled to false
+Dynamically enable window occlusion 0
+1780210840475	Marionette	INFO	Listening on port 50747
+1780210840477	Marionette	DEBUG	Marionette is listening
+Read port: 50747
+1780210840632	Marionette	DEBUG	Accepted connection 0 from 127.0.0.1:50750
+1780210840640	geckodriver::marionette	DEBUG	Connection to Marionette established on 127.0.0.1:50747.
+1780210840676	Marionette	DEBUG	0 -> [0,1,"WebDriver:NewSession",{"acceptInsecureCerts":true,"browserName":"firefox"}]
+1780210840680	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1780210840708	Marionette	DEBUG	Waiting for initial application window
+[ERROR shell_windows::limited_access_features] Error generating feature token: NS_ERROR_FAILURE
+1780210842901	Marionette	DEBUG	0 <- [1,1,null,{"sessionId":"d6902f86-d938-403b-9aac-a04e6a4d0e4c","capabilities":{"acceptInsecureCerts":true,"browserName":"firefox","browserVersion":"151.0.1","platformName":"windows","setWindowRect":true,"unhandledPromptBehavior":"dismiss and notify","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0","moz:buildID":"20260520211922","moz:headless":false,"moz:platformVersion":"10.0","moz:processID":22096,"moz:profile":"C:\\Users\\it\\AppData\\Local\\Temp\\rust_mozprofileABEjaW","moz:shutdownTimeout":60000,"pageLoadStrategy":"normal","timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"strictFileInteractability":false,"moz:accessibilityChecks":false,"moz:webdriverClick":true,"moz:windowless":false,"proxy":{}}}]
+1780210842909	webdriver::server	DEBUG	<- 200 OK {"value":{"sessionId":"d6902f86-d938-403b-9aac-a04e6a4d0e4c","capabilities":{"acceptInsecureCerts":true,"browserNam ... avior":"dismiss and notify","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0"}}}
+1780210842945	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/url {
+  "url": "http:\u002f\u002flocalhost:8080\u002forangehrm"
+}
+1780210842949	Marionette	DEBUG	0 -> [0,2,"WebDriver:Navigate",{"url":"http://localhost:8080/orangehrm"}]
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+1780210844405	Marionette	DEBUG	0 <- [1,2,null,{"value":null}]
+1780210844407	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210844418	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Username\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210844420	Marionette	DEBUG	0 -> [0,3,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Username\"]/parent::div/following-sibling::div//input"}]
+1780210844432	Marionette	DEBUG	0 <- [1,3,{"error":"no such element","message":"Unable to locate element: //label[text()=\"Username\"]/parent::div/following-sibling::div//input","stacktrace":"RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8\nWebDriverError@chrome://remote/content/shared/webdriver/Er ... chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5\ndom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16\n"},null]
+1780210844433	webdriver::server	DEBUG	<- 404 Not Found {"value":{"error":"no such element","message":"Unable to locate element: //label[text()=\"Username\"]/parent ... e://remote/content/shared/webdriver/Errors.sys.mjs:538:5\ndom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16\n"}}
+1780210844946	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Username\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210844948	Marionette	DEBUG	0 -> [0,4,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Username\"]/parent::div/following-sibling::div//input"}]
+1780210845037	Marionette	DEBUG	0 <- [1,4,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}]
+1780210845039	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}
+1780210845050	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/execute/sync {
+  "args": [
+    {
+      "element-6066-11e4-a52e-4f735466 ... =Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"
+}
+1780210845053	Marionette	DEBUG	0 -> [0,5,"WebDriver:ExecuteScript",{"args":[{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}],"script":"/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){i ... Y[Z]=Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"}]
+1780210845077	Marionette	DEBUG	0 <- [1,5,null,{"value":true}]
+1780210845077	webdriver::server	DEBUG	<- 200 OK {"value":true}
+1780210845083	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Username\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210845084	Marionette	DEBUG	0 -> [0,6,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Username\"]/parent::div/following-sibling::div//input"}]
+1780210845085	Marionette	DEBUG	0 <- [1,6,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}]
+1780210845085	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}
+1780210845090	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/eaa2d99d-4079-4713-95fa-4e6bcdd1d161/clear {
+  "id": "eaa2d99d-4079-4713-95fa-4e6bcdd1d161"
+}
+1780210845091	Marionette	DEBUG	0 -> [0,7,"WebDriver:ElementClear",{"id":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}]
+1780210845099	Marionette	DEBUG	0 <- [1,7,null,{"value":null}]
+1780210845099	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210845105	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Username\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210845106	Marionette	DEBUG	0 -> [0,8,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Username\"]/parent::div/following-sibling::div//input"}]
+1780210845107	Marionette	DEBUG	0 <- [1,8,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}]
+1780210845108	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161"}}
+1780210845113	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/eaa2d99d-4079-4713-95fa-4e6bcdd1d161/value {
+  "id": "eaa2d99d-4079-4713-95fa-4e6bcdd1d161",
+  "value": [
+    "o",
+    "a",
+    "n",
+    "h",
+    "t",
+    "t"
+  ],
+  "text": "oanhtt"
+}
+1780210845115	Marionette	DEBUG	0 -> [0,9,"WebDriver:ElementSendKeys",{"id":"eaa2d99d-4079-4713-95fa-4e6bcdd1d161","text":"oanhtt","value":["o","a","n","h","t","t"]}]
+1780210845150	Marionette	DEBUG	0 <- [1,9,null,{"value":null}]
+1780210845151	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210845156	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Password\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210845157	Marionette	DEBUG	0 -> [0,10,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Password\"]/parent::div/following-sibling::div//input"}]
+1780210845160	Marionette	DEBUG	0 <- [1,10,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}]
+1780210845161	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}
+1780210845169	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/execute/sync {
+  "args": [
+    {
+      "element-6066-11e4-a52e-4f735466 ... =Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"
+}
+1780210845171	Marionette	DEBUG	0 -> [0,11,"WebDriver:ExecuteScript",{"args":[{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}],"script":"/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){i ... Y[Z]=Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"}]
+1780210845176	Marionette	DEBUG	0 <- [1,11,null,{"value":true}]
+1780210845177	webdriver::server	DEBUG	<- 200 OK {"value":true}
+1780210845182	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Password\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210845183	Marionette	DEBUG	0 -> [0,12,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Password\"]/parent::div/following-sibling::div//input"}]
+1780210845184	Marionette	DEBUG	0 <- [1,12,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}]
+1780210845184	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}
+1780210845189	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/f780c5b3-5ea6-4d98-9cf8-414bcd72e01e/clear {
+  "id": "f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"
+}
+1780210845190	Marionette	DEBUG	0 -> [0,13,"WebDriver:ElementClear",{"id":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}]
+1780210845204	Marionette	DEBUG	0 <- [1,13,null,{"value":null}]
+1780210845206	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210845213	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002flabel[text()=\"Password\"]\u002fparent::div\u002ffollowing-sibling::div\u002f\u002finput",
+  "using": "xpath"
+}
+1780210845213	Marionette	DEBUG	0 -> [0,14,"WebDriver:FindElement",{"using":"xpath","value":"//label[text()=\"Password\"]/parent::div/following-sibling::div//input"}]
+1780210845215	Marionette	DEBUG	0 <- [1,14,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}]
+1780210845215	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e"}}
+1780210845220	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/f780c5b3-5ea6-4d98-9cf8-414bcd72e01e/value {
+  "id": "f780c5b3- ... ue": [
+    "O",
+    "a",
+    "n",
+    "h",
+    "2",
+    "2",
+    "2",
+    "$",
+    "$",
+    "$"
+  ],
+  "text": "Oanh222$$$"
+}
+1780210845221	Marionette	DEBUG	0 -> [0,15,"WebDriver:ElementSendKeys",{"id":"f780c5b3-5ea6-4d98-9cf8-414bcd72e01e","text":"Oanh222$$$","value":["O","a","n","h","2","2","2","$","$","$"]}]
+1780210845265	Marionette	DEBUG	0 <- [1,15,null,{"value":null}]
+1780210845266	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210845272	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002fbutton[contains(string(),'Login')]",
+  "using": "xpath"
+}
+1780210845273	Marionette	DEBUG	0 -> [0,16,"WebDriver:FindElement",{"using":"xpath","value":"//button[contains(string(),'Login')]"}]
+1780210845274	Marionette	DEBUG	0 <- [1,16,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}}]
+1780210845274	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}}
+1780210845282	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/execute/sync {
+  "args": [
+    {
+      "element-6066-11e4-a52e-4f735466 ... =Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"
+}
+1780210845283	Marionette	DEBUG	0 -> [0,17,"WebDriver:ExecuteScript",{"args":[{"element-6066-11e4-a52e-4f735466cecf":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}],"script":"/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){i ... Y[Z]=Ta;; return this.se_exportedFunctionSymbol.apply(null,arguments);}).apply(window, arguments);}\n).apply(null, arguments);"}]
+1780210845290	Marionette	DEBUG	0 <- [1,17,null,{"value":true}]
+1780210845291	webdriver::server	DEBUG	<- 200 OK {"value":true}
+1780210845295	webdriver::server	DEBUG	-> GET /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/5dbfd659-49ff-4ec3-b47d-61e4636ff870/enabled 
+1780210845295	Marionette	DEBUG	0 -> [0,18,"WebDriver:IsElementEnabled",{"id":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}]
+1780210845296	Marionette	DEBUG	0 <- [1,18,null,{"value":true}]
+1780210845297	webdriver::server	DEBUG	<- 200 OK {"value":true}
+1780210845302	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element {
+  "value": "\u002f\u002fbutton[contains(string(),'Login')]",
+  "using": "xpath"
+}
+1780210845303	Marionette	DEBUG	0 -> [0,19,"WebDriver:FindElement",{"using":"xpath","value":"//button[contains(string(),'Login')]"}]
+1780210845304	Marionette	DEBUG	0 <- [1,19,null,{"value":{"element-6066-11e4-a52e-4f735466cecf":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}}]
+1780210845304	webdriver::server	DEBUG	<- 200 OK {"value":{"element-6066-11e4-a52e-4f735466cecf":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}}
+1780210845309	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/element/5dbfd659-49ff-4ec3-b47d-61e4636ff870/click {
+  "id": "5dbfd659-49ff-4ec3-b47d-61e4636ff870"
+}
+1780210845310	Marionette	DEBUG	0 -> [0,20,"WebDriver:ElementClick",{"id":"5dbfd659-49ff-4ec3-b47d-61e4636ff870"}]
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:8080."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:8080."
+1780210848020	Marionette	DEBUG	0 <- [1,20,null,{"value":null}]
+1780210848028	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210848036	webdriver::server	DEBUG	-> POST /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/elements {
+  "value": "div.oxd-loading-spinner",
+  "using": "css selector"
+}
+1780210848036	Marionette	DEBUG	0 -> [0,21,"WebDriver:FindElements",{"using":"css selector","value":"div.oxd-loading-spinner"}]
+1780210848038	Marionette	DEBUG	0 <- [1,21,null,[]]
+1780210848038	webdriver::server	DEBUG	<- 200 OK {"value":[]}
+1780210848182	webdriver::server	DEBUG	-> DELETE /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c/cookie 
+1780210848182	Marionette	DEBUG	0 -> [0,22,"WebDriver:DeleteAllCookies",{}]
+1780210848184	Marionette	DEBUG	0 <- [1,22,null,{"value":null}]
+1780210848184	webdriver::server	DEBUG	<- 200 OK {"value":null}
+1780210848191	webdriver::server	DEBUG	-> DELETE /session/d6902f86-d938-403b-9aac-a04e6a4d0e4c 
+1780210848191	Marionette	DEBUG	0 -> [0,23,"Marionette:Quit",{"flags":["eForceQuit"]}]
+1780210848192	Marionette	INFO	Stopped listening on port 50747
+1780210848545	Marionette	DEBUG	0 <- [1,23,null,{"cause":"shutdown","forced":false,"in_app":true}]
+1780210848583	Marionette	DEBUG	Marionette stopped listening
+1780210848586	webdriver::server	DEBUG	Teardown session
+1780210848586	geckodriver::marionette	DEBUG	To store minidump files of Firefox crashes the MINIDUMP_SAVE_PATH environment variable needs to be set.
+1780210848595	Marionette	DEBUG	Closed connection 0
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref apz.content_response_timeout
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.backup.enabled
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.contentblocking.introCount
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.discovery.enabled
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.download.panel.shown
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.http.blank_page_with_error_response.enabled
+1780210848789	RemoteAgent	DEBUG	Resetting recommended pref browser.ml.enable
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1780210848792	RemoteAgent	DEBUG	Resetting recommended pref browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features
+1780210848794	RemoteAgent	DEBUG	Resetting recommended pref browser.newtabpage.activity-stream.testing.shouldInitializeFeeds
+1780210848795	RemoteAgent	DEBUG	Resetting recommended pref browser.newtabpage.activity-stream.showSponsoredTopSites
+1780210848795	RemoteAgent	DEBUG	Resetting recommended pref browser.pagethumbnails.capturing_disabled
+1780210848795	RemoteAgent	DEBUG	Resetting recommended pref browser.region.network.url
+1780210848796	RemoteAgent	DEBUG	Resetting recommended pref browser.safebrowsing.blockedURIs.enabled
+1780210848799	RemoteAgent	DEBUG	Resetting recommended pref browser.safebrowsing.downloads.enabled
+1780210848802	RemoteAgent	DEBUG	Resetting recommended pref browser.safebrowsing.malware.enabled
+1780210848806	RemoteAgent	DEBUG	Resetting recommended pref browser.safebrowsing.phishing.enabled
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.search.update
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.startup.couldRestoreSession.count
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.tabs.remote.unloadDelayMs
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.tabs.unloadOnLowMemory
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.tabs.warnOnClose
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.tabs.warnOnCloseOtherTabs
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.tabs.warnOnOpen
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.toolbars.bookmarks.visibility
+1780210848809	RemoteAgent	DEBUG	Resetting recommended pref browser.topsites.contile.enabled
+1780210848810	RemoteAgent	DEBUG	Resetting recommended pref browser.translations.enable
+1780210848810	RemoteAgent	DEBUG	Resetting recommended pref browser.usedOnWindows10.introURL
+1780210848810	RemoteAgent	DEBUG	Resetting recommended pref browser.urlbar.merino.endpointURL
+1780210848811	RemoteAgent	DEBUG	Resetting recommended pref browser.urlbar.merino.ohttpConfigURL
+1780210848811	RemoteAgent	DEBUG	Resetting recommended pref browser.urlbar.merino.ohttpRelayURL
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref browser.urlbar.suggest.searches
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref datareporting.policy.dataSubmissionPolicyAccepted
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref datareporting.usage.uploadEnabled
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref telemetry.fog.test.localhost_port
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref dom.disable_open_during_load
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref dom.file.createInChild
+1780210848812	RemoteAgent	DEBUG	Resetting recommended pref dom.input_events.security.minNumTicks
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.input_events.security.minTimeElapsedInMS
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref threads.lower_mainthread_priority_in_background.enabled
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.ipc.processPriorityManager.enabled
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.max_chrome_script_run_time
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.max_script_run_time
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.navigation.navigationRateLimit.count
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.permissions.testing.enabled
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.push.connection.enabled
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.screenorientation.allow-lock
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref dom.successive_dialog_time_limit
+1780210848813	RemoteAgent	DEBUG	Resetting recommended pref extensions.formautofill.addresses.enabled
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.formautofill.creditCards.enabled
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.getAddons.cache.enabled
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.getAddons.discovery.api_url
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.blocklist.detailsURL
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.blocklist.itemURL
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.hotfix.url
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.systemAddon.update.enabled
+1780210848814	RemoteAgent	DEBUG	Resetting recommended pref extensions.update.background.url
+1780210848815	RemoteAgent	DEBUG	Resetting recommended pref extensions.update.url
+1780210848815	RemoteAgent	DEBUG	Resetting recommended pref extensions.getAddons.get.url
+1780210848815	RemoteAgent	DEBUG	Resetting recommended pref extensions.getAddons.search.browseURL
+1780210848815	RemoteAgent	DEBUG	Resetting recommended pref geo.prompt.open_system_prefs
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref geo.provider.network.url
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref identity.fxaccounts.auth.uri
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref mousewheel.allow_scrolling_more_than_one_page
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref network.connectivity-service.enabled
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref network.http.prompt-temp-redirect
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref places.semanticHistory.featureGate
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref privacy.trackingprotection.enabled
+1780210848816	RemoteAgent	DEBUG	Resetting recommended pref privacy.trackingprotection.pbmode.enabled
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref remote.prefs.recommended.applied
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref security.fileuri.strict_origin_policy
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref security.notification_enable_delay
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref security.remote_settings.intermediates.enabled
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref services.settings.loglevel
+1780210848818	RemoteAgent	DEBUG	Resetting recommended pref signon.autofillForms
+1780210848819	RemoteAgent	DEBUG	Resetting recommended pref signon.management.page.breach-alerts.enabled
+1780210848819	RemoteAgent	DEBUG	Resetting recommended pref signon.management.page.vulnerable-passwords.enabled
+1780210848819	RemoteAgent	DEBUG	Resetting recommended pref signon.rememberSignons
+1780210848820	RemoteAgent	DEBUG	Resetting recommended pref termsofuse.bypassNotification
+1780210848820	RemoteAgent	DEBUG	Resetting recommended pref toolkit.telemetry.server
+1780210848820	RemoteAgent	DEBUG	Resetting recommended pref widget.windows.window_occlusion_tracking.enabled
+Dynamically enable window occlusion 1
+1780210848993	geckodriver::browser	DEBUG	Browser process stopped: exit code: 0
+1780210849048	webdriver::server	DEBUG	<- 200 OK {"value":null}

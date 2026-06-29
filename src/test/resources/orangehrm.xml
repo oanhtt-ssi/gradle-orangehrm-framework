@@ -1,0 +1,46 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Orange HRM">
+    <listeners>
+<!--       <listener class-name="core.MethodListener"></listener>-->
+<!--        <listener class-name="reportConfigs.ExtentTestListener"></listener>-->
+<!--        <listener class-name="reportConfigs.ChainTestReport"></listener>-->
+<!--        <listener class-name="reportConfigs.AllureTestListener"></listener>-->
+    </listeners>
+<!--    <parameter name="Url" value="https://rode.com/en/support/where-to-buy"/>-->
+<!--    <parameter name="Url" value="https://www.facebook.com"/>-->
+<parameter name="Url" value="http://localhost:8080/orangehrm"/>
+
+    <test name="Run on CHROME" preserve-order="true">
+        <parameter name="Browser" value="Url"></parameter>
+<!--        <parameter name="adminUsername" value="oanhtt"/>-->
+<!--        <parameter name="adminPassword" value="Oanh222$$$"/>-->
+<!--        <parameter name="employeeFirstName" value="Mariah"/>-->
+<!--        <parameter name="employeeLastName" value="Carey"/>-->
+<!--        <parameter name="employeeUsername" value="mariah_carey"/>-->
+<!--        <parameter name="employeePassword" value="Mariah222$$$"/>-->
+<!--        <parameter name="employeeDOB" value="2015-09-03"/>-->
+<!--        <parameter name="employeeGender" value="Female"/>-->
+<!--        <parameter name="employeeMaritalStatus" value="Single"/>-->
+        <classes>
+            <class name="employee.Level_25_Data_Test_V_JSON"></class>
+        </classes>
+    </test>
+
+<!--    <test name="Run on FIREFPOX" preserve-order="true">-->
+<!--        <parameter name="Browser" value="Firefox"/>-->
+<!--        <classes>-->
+<!--            <class name="employee.Level_23_Browser_Config"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Run on EDGE" preserve-order="true">-->
+<!--        <parameter name="Browser" value="Edge"/>-->
+<!--        <classes>-->
+<!--            <class name="employee.Level_23_Browser_Config"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+
+
+</suite>

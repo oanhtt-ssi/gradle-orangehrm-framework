@@ -1,0 +1,102 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.orangehrm'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation group: 'org.testng', name: 'testng', version: '7.11.0'
+    implementation group: 'org.testng', name: 'testng', version: '7.11.0'
+    implementation group: 'org.seleniumhq.selenium', name: 'selenium-support', version: '4.38.0'
+    implementation group: 'org.seleniumhq.selenium', name: 'selenium-java', version: '4.38.0'
+
+    implementation group: 'org.apache.poi', name: 'poi', version: '5.5.1'
+    implementation group: 'org.apache.poi', name: 'poi-ooxml-lite', version: '5.5.1'
+    implementation group: 'org.apache.poi', name: 'poi-ooxml', version: '5.5.1'
+    implementation group: 'tools.jackson.core', name: 'jackson-databind', version: '3.1.2'
+    implementation group: 'tools.jackson.core', name: 'jackson-core', version: '3.1.2'
+    implementation group: 'com.aventstack', name: 'extentreports', version: '5.1.2'
+    implementation group: 'com.aventstack', name: 'chaintest-testng', version: '1.0.12'
+    implementation group: 'io.qameta.allure', name: 'allure-testng', version: '2.30.0'
+    implementation group: 'net.rcarz', name: 'jira-client', version: '0.5'
+    implementation group: 'net.datafaker', name: 'datafaker', version: '2.5.4'
+    implementation group: 'org.aspectj', name: 'aspectjweaver', version: '1.9.24'
+    implementation group: 'org.aeonbits.owner', name: 'owner', version: '1.0.12'
+    runtimeOnly group: 'org.aspectj', name: 'aspectjweaver', version: '1.9.24'
+
+    implementation('com.github.javafaker:javafaker:1.0.2') {
+        exclude group: 'org.yaml', module: 'snakeyaml'
+    }
+    implementation group: 'org.yaml', name: 'snakeyaml', version: '2.0'
+
+}
+
+compileJava.options.encoding = 'UTF-8'
+compileTestJava.options.encoding = 'UTF-8'
+
+
+test {
+    useTestNG() {
+        suites 'src/test/resources/orangehrm.xml'
+        outputDirectory = file("$projectDir/test-output")
+    }
+
+    testLogging {
+        showStandardStreams = true
+    }
+
+    systemProperty "file.encoding","utf-8"
+    systemProperty 'env' ,System.getProperty('env','dev')
+
+    reports {
+        html {
+            required = true
+            outputLocation = layout.buildDirectory.dir("custom-reports/tests")
+        }
+    }
+
+    tasks.register("envDev",Test){
+        description = "Run on Develop environment"
+        testClassesDirs = sourceSets.test.output.classesDirs
+        classpath = sourceSets.test.runtimeClasspath
+        useTestNG(){
+            suites 'src/test/resources/RunOrangeDEV.xml'
+            outputDirectory = file("$projectDir/test-output")
+        }
+    }
+
+    tasks.register("envTest",Test){
+        description = "Run on Test environment"
+        testClassesDirs = sourceSets.test.output.classesDirs
+        classpath = sourceSets.test.runtimeClasspath
+        useTestNG(){
+            suites 'src/test/resources/RunOrangeTEST.xml'
+            outputDirectory = file("$projectDir/test-output")
+        }
+    }
+
+    tasks.register("envStaging",Test){
+        description = "Run on Staging environment"
+        testClassesDirs = sourceSets.test.output.classesDirs
+        classpath = sourceSets.test.runtimeClasspath
+        useTestNG(){
+            suites 'src/test/resources/RunOrangeSTAGING.xml'
+            outputDirectory = file("$projectDir/test-output")
+        }
+    }
+
+    tasks.register("smokeTest",Test){
+        description = "Smoke Test"
+        testClassesDirs = sourceSets.test.output.classesDirs
+        classpath = sourceSets.test.runtimeClasspath
+        useTestNG(){
+            suites 'src/test/resources/orangehrm.xml'
+            outputDirectory = file("$projectDir/test-output")
+        }
+    }
+}
